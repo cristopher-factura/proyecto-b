@@ -1,35 +1,39 @@
-# vue
-
-This template should help get you started developing with Vue 3 in Vite.
-
-## Recommended IDE Setup
-
-[VS Code](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=johnsoncodehk.volar) (and disable Vetur).
-
-## Type Support for `.vue` Imports in TS
-
-Since TypeScript cannot handle type information for `.vue` imports, they are shimmed to be a generic Vue component type by default. In most cases this is fine if you don't really care about component prop types outside of templates.
-
-However, if you wish to get actual prop types in `.vue` imports (for example to get props validation when using manual `h(...)` calls), you can run `Volar: Switch TS Plugin on/off` from VS Code command palette.
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vitejs.dev/config/).
-
 ## Project Setup
 
-```sh
-npm install
-```
-
-### Compile and Hot-Reload for Development
+#### 1. Clona tu plantilla base en una carpeta nueva
 
 ```sh
-npm run dev
+git clone https://github.com/cristopher-factura/safe_basets_admin.git nombre-nuevo-proyecto
 ```
 
-### Type-Check, Compile and Minify for Production
+#### 2. Entra a la carpeta
 
 ```sh
-npm run build
+cd nombre-nuevo-proyecto
 ```
+
+#### 3. Renombra el origen para que sea tu "fuente de actualizaciones"
+
+```sh
+git remote rename origin upstream
+```
+
+#### 4. Vincula el proyecto a su propio repositorio  (nuevo proyecto)
+```sh
+git remote add origin https://github.com/tu-usuario/proyecto-actual.git
+```
+
+#### 5. Sube el código inicial a tu nuevo repo
+```sh
+git push -u origin main
+```
+
+------------
+### Actualizar el proyecto con cambios de la plantilla base
+
+Cuando la plantilla base se actualiza, puedes traer esos cambios a tu proyecto sin sobrescribir tus modificaciones locales utilizando Git. Para ello, primero asegúrate de haber configurado la plantilla base como un *remote* llamado `upstream`. Luego, ejecuta:
+
+```sh
+git pull upstream main
+```
+De esta manera tendremos actualizado el codigo del proyecto base en todos los proyectos.
