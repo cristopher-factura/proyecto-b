@@ -17,7 +17,7 @@ watch(buyNowUrl, val => {
     :href="buyNowUrl"
     target="_blank"
   >
-    Buy Now
+    COMPRAR AHORA
     <span class="button-inner" />
   </a>
 </template>
